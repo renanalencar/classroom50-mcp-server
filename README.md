@@ -30,7 +30,7 @@ npm run build
 Claude Code:
 
 ```sh
-claude mcp add classroom50 -- node /absolute/path/to/classroom50-mcp/build/index.js
+claude mcp add classroom50 -- node /absolute/path/to/classroom50-mcp-server/build/index.js
 ```
 
 Other clients (JSON):
@@ -40,7 +40,7 @@ Other clients (JSON):
   "mcpServers": {
     "classroom50": {
       "command": "node",
-      "args": ["/absolute/path/to/classroom50-mcp/build/index.js"]
+      "args": ["/absolute/path/to/classroom50-mcp-server/build/index.js"]
     }
   }
 }
